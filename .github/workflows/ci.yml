@@ -23,8 +23,11 @@ jobs:
           distribution: temurin
           cache: maven
 
-      # - name: Check Code Formatting (Spotless)
-        # run: ./mvnw spotless:check
+      - name: Give Maven Wrapper Permission
+        run: chmod +x mvnw
+
+      - name: Check Code Formatting (Spotless)
+        run: ./mvnw spotless:check
 
       - name: Run Linter (Checkstyle)
         run: ./mvnw checkstyle:check
