@@ -66,9 +66,9 @@ jobs:
   # ==========================================
   # JOB 3: DEPLOY
   # ==========================================
-  # deploy:
-    # name: Deploy Application
-    # needs:
-      # - build-java-app
-    # uses: ./.github/workflows/cd.yml
-    # secrets: inherit
+  deploy:
+    name: Deploy Application
+    needs:
+      - build-java-app
+    uses: ./.github/workflows/cd.yml
+    secrets: inherit
