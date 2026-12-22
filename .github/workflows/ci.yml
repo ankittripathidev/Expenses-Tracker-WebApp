@@ -27,7 +27,7 @@ jobs:
         run: chmod +x mvnw
 
       - name: Check Code Formatting (Spotless)
-        run: ./mvnw spotless:check
+        run: ./mvnw spotless:check -e
 
       - name: Run Linter (Checkstyle)
         run: ./mvnw checkstyle:check
