@@ -66,3 +66,16 @@ jobs:
           name: spring-boot-app
           path: target/*.jar
           retention-days: 30
+
+
+# ==========================================
+# JOB 3: DEPLOY
+  # ==========================================
+  deploy:
+    name: Deploy Application
+    needs:
+      - frontend-build
+      - backend-build 
+    uses: ./.github/workflows/cd.yml
+    secrets: inherit
+

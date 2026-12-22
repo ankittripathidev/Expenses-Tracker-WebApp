@@ -3,7 +3,7 @@
 # ============================================================
 
 # Maven + Java 17 image for building the application
-FROM maven:3.9-eclipse-temurin-17 As builder
+FROM maven:3.9-eclipse-temurin-17 AS builder
 
 # Set working directory inside the container
 WORKDIR /app
