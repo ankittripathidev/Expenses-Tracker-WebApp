@@ -52,7 +52,9 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/expenses-tracker:latest
+          tags: |
+              ${{ secrets.DOCKERHUB_USERNAME }}/expenses-tracker:latest
+              ${{ secrets.DOCKERHUB_USERNAME }}/expenses-tracker-nginx:latest
        
       - name: Upload Reports
         uses: actions/upload-artifact@v7
